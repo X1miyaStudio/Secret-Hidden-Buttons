@@ -1,6 +1,14 @@
 {
     "pack": {
         "pack_format": 94,
-        "description": "x1miya anim"
+        "description": "x1miya anim",
+        "min_format": [
+            94,
+            1
+        ],
+        "max_format": [
+            94,
+            1
+        ]
     }
 }

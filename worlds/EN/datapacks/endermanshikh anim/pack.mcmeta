@@ -1,6 +1,14 @@
 {
     "pack": {
         "pack_format": 94,
-        "description": "endermanshikh anim"
+        "description": "endermanshikh anim",
+        "min_format": [
+            94,
+            1
+        ],
+        "max_format": [
+            94,
+            1
+        ]
     }
 }

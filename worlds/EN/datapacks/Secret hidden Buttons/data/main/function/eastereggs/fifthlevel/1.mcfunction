@@ -1,4 +1,4 @@
-tellraw @p "<X1miya> Bro, I updated this map, did you really think I'd leave the button in the exact same spot?"
+tellraw @a "<X1miya> Bro, I updated this map, did you really think I'd leave the button in the exact same spot?"
 scoreboard players add @a SP 1 
 
 schedule function main:eastereggs/fifthlevel/messages/1 1s

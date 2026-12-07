@@ -1,6 +1,14 @@
 {
     "pack": {
-        "description": "\u00a76Secret Hidden Buttons \u00a74V2.1\n\u00a7aBy X1miya",
-        "pack_format": 94
+        "description": "§6Secret Hidden Buttons §4V2.2\n§aBy X1miya",
+        "pack_format": 94,
+        "min_format": [
+            94,
+            1
+        ],
+        "max_format": [
+            94,
+            1
+        ]
     }
 }

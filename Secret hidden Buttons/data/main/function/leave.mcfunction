@@ -2,7 +2,7 @@ time set day
 weather clear
 
 tp @a 0 5 0 -180 0
-spawnpoint @a 0 5 0 -180
+spawnpoint @a 0 5 0 -180 0
 
 scoreboard players set @a SP1 0
 scoreboard players set @a SP4 0
@@ -56,6 +56,20 @@ setblock 116 4 -46 minecraft:crimson_button[facing=north]
 setblock 29 4 -135 polished_blackstone_button[face=floor]
 
 setblock 77 4 42 minecraft:stone_button[face=floor]
+
+setblock -4 4 -30 minecraft:stone_button[face=floor]
+setblock 46 4 -134 minecraft:stone_button[face=floor,facing=west]
+setblock 101 18 -132 minecraft:stone_button[face=floor]
+setblock 128 15 -94 minecraft:stone_button[facing=east]
+setblock 106 12 -113 minecraft:stone_button[facing=south]
+fill 15 11 -121 15 12 -120 minecraft:barrier
+kill @e[type=minecraft:warden]
+
+execute positioned 8 5 -121 as @e[type=minecraft:item_display,tag=aj.x1miya.root,distance=..15] run function animated_java:x1miya/remove/this
+execute positioned 8 5 -121 as @e[type=minecraft:item_display,tag=aj.lor1odik.root,distance=..15] run function animated_java:lor1odik/remove/this
+execute positioned 8 5 -121 as @e[type=minecraft:item_display,tag=aj.galax007pro.root,distance=..15] run function animated_java:galax007pro/remove/this
+execute positioned 8 5 -121 as @e[type=minecraft:item_display,tag=aj.qweezik.root,distance=..15] run function animated_java:qweezik/remove/this
+execute positioned 8 5 -121 as @e[type=minecraft:item_display,tag=aj.endermanshikh.root,distance=..15] run function animated_java:endermanshikh/remove/this
 
 clear @a
 team leave @a
