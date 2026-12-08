@@ -26,8 +26,8 @@ execute as @a[scores={SP=8}] run tellraw @s [{"text":""},{"text":"<"},{"color":"
 execute as @a[scores={SP=9}] run tellraw @s [{"text":""},{"text":"<"},{"color":"#00aa00","obfuscated":true,"bold":true,"text":"???"},{"text":"> Отлично!"}]
 execute as @a[scores={SP=9}] run tellraw @s [{"text":""},{"text":"<"},{"color":"#00aa00","obfuscated":true,"bold":true,"text":"???"},{"text":"> Осталось только найти последнюю в этом лобби. И тогда ты сможешь открыть секретный уровень. Удачи!"}]
 
-execute at @a run summon firework_rocket ~ ~5 ~5 {FireworksItem:{id:"firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"creeper",has_flicker:true,has_trail:true,colors:[I;3997440],fade_colors:[I;479748]}]}}}}
-execute at @a run summon firework_rocket ~ ~5 ~ {FireworksItem:{id:"firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"creeper",has_flicker:true,has_trail:true,colors:[I;3997440],fade_colors:[I;479748]}]}}}}
-execute at @a run summon firework_rocket ~5 ~5 ~ {FireworksItem:{id:"firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"creeper",has_flicker:true,has_trail:true,colors:[I;3997440],fade_colors:[I;479748]}]}}}}
+execute at @a run summon firework_rocket ~ ~5 ~5 {FireworksItem:{id:"firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"creeper",has_twinkle:true,has_trail:true,colors:[I;3997440],fade_colors:[I;479748]}]}}}}
+execute at @a run summon firework_rocket ~ ~5 ~ {FireworksItem:{id:"firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"creeper",has_twinkle:true,has_trail:true,colors:[I;3997440],fade_colors:[I;479748]}]}}}}
+execute at @a run summon firework_rocket ~5 ~5 ~ {FireworksItem:{id:"firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"creeper",has_twinkle:true,has_trail:true,colors:[I;3997440],fade_colors:[I;479748]}]}}}}
 
 schedule function main:basic/titles/x1miyastudio 5s
